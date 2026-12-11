@@ -13,27 +13,27 @@ const App=()=> {
       <div className="flex flex-nowrap gap-15 mt-15">
       <button className="bg-black rounded-3xl font-bold py-1 px-8 text-white">Book</button>
       <button className="bg-gray-200 rounded-3xl font-bold py-1 px-8">Contact us</button>
-      <div className="flex flex-nowrap">
-        <div>
-          <h1></h1>
-          <p></p>
+      </div>
+      <div className="flex flex-nowrap mt-15 gap-4">
+        <div className="">
+          <h1 className="font-bold place-self-center text-xl">32</h1>
+          <p className="font-bold place-self-centertext-md">Cargo Ships</p>
         </div>
         <div>
-          <h1></h1>
-          <p></p>
+          <h1 className="font-bold place-self-center text-xl">5m+</h1>
+          <p className="font-bold text-md">Trusted Clients</p>
         </div>
         <div>
-          <h1></h1>
-          <p></p>
+          <h1 className="font-bold place-self-center text-xl">1889</h1>
+          <p className="font-bold text-md">Year founded</p>
         </div>
         <div>
-          <h1></h1>
-          <p></p>
+          <h1 className="font-bold place-self-center text-xl">600m+</h1>
+          <p className="font-bold text-md">Cargo Shipped</p>
         </div>
       </div>
       </div>
-      </div>
-      <div className="mr-15">
+      <div className="mr-10">
         <div className="bg-gray-200 rounded-4xl w-100 h-140 mr-15"></div>
         <div className="bg-gray-400 -translate-y-100 translate-x-80 rounded-3xl w-40 h-20"></div>
       </div>
