@@ -41,9 +41,39 @@ const App=()=> {
       <section className="bg-[#FAFAFA]">
         <h1 className="text-5xl font-bold text-center mt-15">SeaWay</h1>
         <p className="text-center font-bold text-lg mt-2">The Sea is Ours.</p>
-        <p className="text-center font-bold text-md mt-5 mb-30">Seaway Cargo Shipping Ltd is </p>
+        <p className="text-center font-bold text-md  mx-60 mt-5 mb-30">Seaway Cargo Shipping Ltd was founded 
+          and established in the year 1889, moving entrusted goods from continents to continents. Seaway has been here,
+           holding memories and good sayings from our trusted clients. From handling full container storage, to delivering oversized machineries,
+           You name it, We move it, We are SeaWay, We Own the Sea.</p>
       </section>
-      <section className="bg-[#FAFAFA]"></section>
+      <section className="bg-[#FAFAFA]">
+        <div className="flex flex-col">
+          <div className="flex justify-between">
+            <div className="bg-gray-400 w-60  h-40 rounded-4xl ml-30"></div>
+            <div className="mr-30">sdilsslvjsov</div>
+          </div>
+          <div className="flex justify-between">
+            <div className="bg-gray-400 w-60  h-40 rounded-4xl ml-30">sdvnisvil</div>
+            <div>sdilvisods</div>
+          </div>
+          <div>
+            <div>dslkivhsih</div>
+            <div>sddilvhilshilvil</div>
+          </div>
+          <div>
+            <div>sdklnsllsv</div>
+            <div>sdilhihilsddj</div>
+          </div>
+          <div>
+            <div>sdhsdililsd</div>
+            <div>sdisilijsidjos</div>
+          </div>
+          <div>
+            <div>sdbbilsdllds</div>
+            <div>dsliisdlnlnsdnlnds</div>
+          </div>
+        </div>
+      </section>
     <footer className="bg-black">
       <h3 className="font-bold text-lg text-[#FAFAFA] ml-5 pt-4 text-left">SeaWay</h3>
       <p className="font-bold text-md text-[#FAFAFA] ml-5 text-left">The Sea is Ours.</p>
