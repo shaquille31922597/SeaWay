@@ -15,7 +15,7 @@ const App=()=> {
       <button className="bg-gray-200 rounded-3xl font-bold py-1 px-8">Contact us</button>
       </div>
       <div className="flex flex-nowrap mt-25 gap-4">
-        <div className="">
+        <div>
           <h1 className="font-bold place-self-center text-xl">32</h1>
           <p className="font-bold place-self-centertext-md">Cargo Ships</p>
         </div>
@@ -34,43 +34,35 @@ const App=()=> {
       </div>
       </div>
       <div className="mr-15">
-        <div className="bg-gray-200 rounded-4xl w-100 h-140 mr-15"></div>
+        <div className="bg-gray-300 rounded-4xl w-100 h-140 mr-15"></div>
         <div className="bg-gray-400 -translate-y-100 translate-x-80 rounded-3xl w-40 h-20"></div>
       </div>
     </header>
       <section className="bg-[#FAFAFA]">
-        <h1 className="text-5xl font-bold text-center mt-15">SeaWay</h1>
+        <h1 className="text-5xl font-bold text-center mt-25">SeaWay</h1>
         <p className="text-center font-bold text-lg mt-2">The Sea is Ours.</p>
-        <p className="text-center font-bold text-md  mx-60 mt-5 mb-30">Seaway Cargo Shipping Ltd was founded 
+        <p className="text-center font-bold text-md  mx-60 mt-5 mb-15">Seaway Cargo Shipping Ltd was founded 
           and established in the year 1889, moving entrusted goods from continents to continents. Seaway has been here,
            holding memories and good sayings from our trusted clients. From handling full container storage, to delivering oversized machineries,
            You name it, We move it, We are SeaWay, We Own the Sea.</p>
       </section>
       <section className="bg-[#FAFAFA]">
-        <div className="flex flex-col">
-          <div className="flex justify-between">
-            <div className="bg-gray-400 w-60  h-40 rounded-4xl ml-30"></div>
-            <div className="mr-30">sdilsslvjsov</div>
-          </div>
-          <div className="flex justify-between">
-            <div className="bg-gray-400 w-60  h-40 rounded-4xl ml-30">sdvnisvil</div>
-            <div>sdilvisods</div>
+        <div className="flex flex-wrap gap-1 mb-40 justify-center">
+          <div>
+            <div className="bg-gray-400 w-80 h-50 rounded-4xl"></div>
+            <div></div>
           </div>
           <div>
-            <div>dslkivhsih</div>
-            <div>sddilvhilshilvil</div>
+            <div className="bg-gray-400 w-80 h-50 rounded-4xl"></div>
+            <div></div>
           </div>
           <div>
-            <div>sdklnsllsv</div>
-            <div>sdilhihilsddj</div>
+            <div className="bg-gray-400 w-80 h-50 rounded-4xl"></div>
+            <div></div>
           </div>
           <div>
-            <div>sdhsdililsd</div>
-            <div>sdisilijsidjos</div>
-          </div>
-          <div>
-            <div>sdbbilsdllds</div>
-            <div>dsliisdlnlnsdnlnds</div>
+            <div className="bg-gray-400 w-80 h-50 rounded-4xl"></div>
+            <div></div>
           </div>
         </div>
       </section>
