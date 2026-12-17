@@ -41,28 +41,41 @@ const App=()=> {
       <section className="bg-[#FAFAFA]">
         <h1 className="text-5xl font-bold text-center mt-25">SeaWay</h1>
         <p className="text-center font-bold text-lg mt-2">The Sea is Ours.</p>
-        <p className="text-center font-bold text-md  mx-60 mt-5 mb-15">Seaway Cargo Shipping Ltd was founded 
+        <p className="text-justify font-bold text-md  mx-70 mt-5 mb-5">Seaway Cargo Shipping Ltd was founded 
           and established in the year 1889, moving entrusted goods from continents to continents. Seaway has been here,
            holding memories and good sayings from our trusted clients. From handling full container storage, to delivering oversized machineries,
-           You name it, We move it, We are SeaWay, We Own the Sea.</p>
+           You name it, We move it, We are SeaWay, We Own the Sea. SeaWay offers amazing services to their trusted clients and their new clients, 
+          our services includes:</p>
       </section>
       <section className="bg-[#FAFAFA]">
-        <div className="flex flex-wrap gap-1 mb-40 justify-center">
-          <div>
-            <div className="bg-gray-400 w-80 h-50 rounded-4xl"></div>
-            <div></div>
+        <div className="flex flex-wrap gap-1 mb-40 mx-30 justify-center">
+          <div className="">
+          <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="font-bold place-self-center text-md">Shipping nternationally</div>
           </div>
           <div>
-            <div className="bg-gray-400 w-80 h-50 rounded-4xl"></div>
-            <div></div>
+            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="font-bold place-self-center text-md">Shared or Full Containers</div>
           </div>
           <div>
-            <div className="bg-gray-400 w-80 h-50 rounded-4xl"></div>
-            <div></div>
+            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="font-bold place-self-center text-md">High Maintainence of Goods</div>
           </div>
           <div>
-            <div className="bg-gray-400 w-80 h-50 rounded-4xl"></div>
-            <div></div>
+            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="font-bold place-self-center text-md">Warehousing</div>
+          </div>
+          <div>
+            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="font-bold place-self-center text-md">Accountability</div>
+          </div>
+          <div>
+            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="font-bold place-self-center text-md">Availability</div>
+          </div>
+          <div>
+            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="font-bold place-self-center text-md">Trust and Safe Delivery</div>
           </div>
         </div>
       </section>
@@ -73,7 +86,7 @@ const App=()=> {
         <div className="ml-5">
           <h1 className="text-[#FAFAFA] font-bold text-lg">Our Services</h1>
           <ul>
-            <li className="text-[#FAFAFA] font-semibold text-md">Shipping FCL</li>
+            <li className="text-[#FAFAFA] font-semibold text-md">Shipping FCL</li> 
             <li className="text-[#FAFAFA] font-semibold text-md">Shipping LCL</li>
             <li className="text-[#FAFAFA] font-semibold text-md">Warehousing</li>
             <li className="text-[#FAFAFA] font-semibold text-md"></li>
