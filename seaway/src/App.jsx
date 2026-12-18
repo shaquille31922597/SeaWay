@@ -2,7 +2,7 @@ const App=()=> {
   return (
     <main className="bg-[#FAFAFA] w-screen h-screen">
     <nav className="w-screen h-6 content-center">
-      <h1 className="font-bold text-sm text-left ml-2 mt-2">SEAWAY</h1>
+      <h1 className="font-bold text-xsm lg:text-sm text-left ml-2 mt-2">SEAWAY</h1>
     </nav>
     <header className="flex flex-nowrap justify-between mt-15">
       <div className="ml-15 mt-15">
@@ -41,17 +41,17 @@ const App=()=> {
       <section className="bg-[#FAFAFA]">
         <h1 className="text-5xl font-bold text-center mt-25">SeaWay</h1>
         <p className="text-center font-bold text-lg mt-2">The Sea is Ours.</p>
-        <p className="text-justify font-bold text-md  mx-70 mt-5 mb-5">Seaway Cargo Shipping Ltd was founded 
+        <p className="text-justify font-bold text-md mx-70 mt-5 mb-5">Seaway Cargo Shipping Ltd was founded 
           and established in the year 1889, moving entrusted goods from continents to continents. Seaway has been here,
-           holding memories and good sayings from our trusted clients. From handling full container storage, to delivering oversized machineries,
-           You name it, We move it, We are SeaWay, We Own the Sea. SeaWay offers amazing services to their trusted clients and their new clients, 
+          holding memories and good sayings from our trusted clients. From handling full container storage, 
+          to delivering oversized machineries, SeaWay offers amazing services to their trusted clients and their new clients,
           our services includes:</p>
       </section>
       <section className="bg-[#FAFAFA]">
-        <div className="flex flex-wrap gap-1 mb-40 mx-30 justify-center">
-          <div className="">
-          <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
-            <div className="font-bold place-self-center text-md">Shipping nternationally</div>
+        <div className="flex flex-wrap gap-1 mb-40 mx-20 justify-center">
+          <div>
+            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="font-bold place-self-center text-md">Shipping Internationally</div>
           </div>
           <div>
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
@@ -79,10 +79,25 @@ const App=()=> {
           </div>
         </div>
       </section>
+      <section>
+        <h1 className="text-5xl font-bold text-center mt-15">Why Choose SeaWay</h1>
+        <p className="text-justify font-bold text-md mx-70 mt-5">We own the Sea. You name it, we move it, We are SeaWay,
+          We put our customer's trust ahead, giving our customers reassured reliability and smooth delivery. We are trusted
+          by 5m+ customers worldwide, delivering and standing out for customers.</p>
+          <p className="font-bold text-md text-center mb-9">You Can Become One Two</p>
+        <div className="flex flex-nowrap justify-center mb-30 gap-5">
+          <button className="bg-black text-white font-bold text-md rounded-3xl py-1 px-4">Become a Customer</button>
+          <a href="" className="py-1 px-10 font-bold text-md rounded-3xl bg-[#E5E5E5]">Call us</a>
+        </div>
+      </section>
+      <section>
+        <h1 className="text-5xl font-bold text-center mt-15">We Are SeaWay,</h1>
+        <p className="text-5xl font-bold text-center mb-15">You Name It, We Move It.</p>
+      </section>
     <footer className="bg-black">
       <h3 className="font-bold text-lg text-[#FAFAFA] ml-5 pt-4 text-left">SeaWay</h3>
       <p className="font-bold text-md text-[#FAFAFA] ml-5 text-left">The Sea is Ours.</p>
-      <div className="flex flex-nowrap h-auto w-srceen mt-5 justify-between">
+      <div className="flex flex-nowrap h-auto w-srceen mt-5 mb-10 justify-evenly gap-20">
         <div className="ml-5">
           <h1 className="text-[#FAFAFA] font-bold text-lg">Our Services</h1>
           <ul>
