@@ -2,7 +2,7 @@ const App=()=> {
   return (
     <main className="bg-[#FAFAFA] w-screen h-screen">
     <nav className="w-screen h-4 lg:h-6 content-center">
-      <h1 className="font-bold text-sm text-left ml-2 mt-2">SEAWAY</h1>
+      <h1 className="font-bold md:text-lg lg:text-sm text-left md:ml-4 lg:ml-2 mt-2">SEAWAY</h1>
     </nav>
     <header className="flex flex-nowrap gap-5 justify-between mx-5 mt-20">
       <div className="md:ml-5 lg:ml-10 mt-15">
@@ -11,10 +11,10 @@ const App=()=> {
       <p className="font-bold text-sm sm:text-md mt-6 text-left"> Moving Across the World, Trusted by Millions Worldwide.</p>
       <p className="font-bold text-sm sm:text-md mt-2">SeaWay, The Sea is Ours.</p>
       <div className="flex flex-nowrap gap-15 mt-10">
-      <button className="bg-blue-600 rounded-3xl text-nowrap font-bold py-1 px-8 text-white">Book now</button>
-      <button className="bg-gray-200 rounded-3xl text-nowrap font-bold py-1 px-8">Contact us</button>
+      <button className="bg-blue-600 rounded-3xl text-nowrap md:text-sm lg:text-md font-bold py-1 px-8 text-white">Book now</button>
+      <button className="bg-gray-200 rounded-3xl text-nowrap md:text-sm lg:text-md font-bold py-1 px-8">Contact us</button>
       </div>
-      <div className="flex flex-nowrap md:mt-40 lg:mt-30 align-center gap-3">
+      <div className="flex flex-nowrap md:mt-30 lg:mt-25 align-center gap-3">
         <div className="content-center">
           <h1 className="font-bold place-self-center text-2xl">32</h1>
           <p className="font-bold text-nowrap place-self-content text-md">Cargos Shipped</p>
@@ -39,52 +39,52 @@ const App=()=> {
       </div>
     </header>
       <section className="bg-[#FAFAFA]">
-        <h1 className="md:text-4xl lg:text-5xl font-bold text-center mt-25">SeaWay</h1>
+        <h1 className="md:text-4xl lg:text-5xl font-bold text-center mt-15">SeaWay</h1>
         <p className="text-center font-bold text-lg mt-2">The Sea is Ours.</p>
-        <p className="md:text-center lg:text-justify font-bold text-md md:mx-30 lg:mx-70 mt-5 mb-5">Seaway Cargo Shipping Ltd was founded 
+        <p className="text-center font-bold text-md md:mx-30 lg:mx-40 mt-5 mb-5">Seaway Cargo Shipping Ltd was founded 
           and established in the year 1889, moving entrusted goods from continents to continents. Seaway has been here,
           holding memories and good sayings from our trusted clients. From handling full container storage, 
           to delivering oversized machineries, SeaWay offers amazing services to their trusted clients and their new clients,
           our services includes:</p>
       </section>
       <section className="bg-[#FAFAFA]">
-        <div className="flex flex-wrap gap-1 md:mb-20 lg:mb-40 md:mx-0 lg:mx-20 justify-center">
+        <div className="flex flex-wrap gap-1 md:mb-20 lg:mb-40 md:mx-5 justify-center">
           <div className="">
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
-            <div className="font-bold place-self-center text-md">Shipping Internationally</div>
+            <div className="font-bold place-self-center md:text-sm lg:text-md">Shipping Internationally</div>
           </div>
           <div>
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
-            <div className="font-bold place-self-center text-md">Shared or Full Containers</div>
+            <div className="font-bold place-self-center md:text-sm lg:text-md">Shared or Full Containers</div>
           </div>
           <div>
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
-            <div className="font-bold place-self-center text-md">High Maintainence of Goods</div>
+            <div className="font-bold place-self-center md:text-sm lg:text-md">High Maintainence of Goods</div>
           </div>
           <div>
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
-            <div className="font-bold place-self-center text-md">Warehousing</div>
+            <div className="font-bold place-self-center md:text-sm lg:text-md">Warehousing</div>
           </div>
           <div>
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
-            <div className="font-bold place-self-center text-md">Accountability</div>
+            <div className="font-bold place-self-center md:text-sm lg:text-md">Accountability</div>
           </div>
           <div>
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
-            <div className="font-bold place-self-center text-md">Availability</div>
+            <div className="font-bold place-self-center md:text-sm lg:text-md">Availability</div>
           </div>
           <div>
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
-            <div className="font-bold place-self-center text-md">Trust and Safe Delivery</div>
+            <div className="font-bold place-self-center md:text-sm lg:text-md">Trust and Safe Delivery</div>
           </div>
         </div>
       </section>
       <section>
-        <h1 className="md:text-4xl lg:text-5xl font-bold text-center md:mt-10 lg:mt-15">Why Choose SeaWay</h1>
+        <h1 className="md:text-4xl lg:text-5xl font-bold text-center mt-10">Why Choose SeaWay</h1>
         <p className="text-justify font-bold mb-5 text-md md:mx-30 lg:mx-70 mt-5">We own the Sea. You name it, we move it, We are SeaWay,
           We put our customer's trust ahead, giving our customers reassured reliability and smooth delivery. We are trusted
           by 5m+ customers worldwide, delivering and standing out for customers. You Can Become One Two</p>
-        <div className="flex flex-nowrap justify-center mb-30 gap-5">
+        <div className="flex flex-nowrap justify-center md:mb-20 lg:mb-30 gap-5">
           <button className="bg-blue-600 text-white text-center font-bold md:text-sm lg:text-md rounded-3xl py-1 px-4">Become a Customer</button>
           <a href="" className="py-1 px-10 font-bold text-center md:text-sm lg:text-md rounded-3xl bg-[#E5E5E5]">Call us</a>
         </div>
@@ -96,7 +96,7 @@ const App=()=> {
     <footer className="bg-black">
       <h3 className="font-bold text-lg text-[#FAFAFA] ml-5 pt-4 text-left">SeaWay</h3>
       <p className="font-bold text-md text-[#FAFAFA] ml-5 text-left">The Sea is Ours.</p>
-      <div className="flex flex-nowrap h-auto w-srceen mt-5 mb-10 justify-evenly gap-20">
+      <div className="flex flex-nowrap h-auto w-srceen mt-5 mb-10 justify-between gap-20">
         <div className="ml-5">
           <h1 className="text-[#FAFAFA] font-bold text-lg">Our Services</h1>
           <ul>
@@ -115,14 +115,14 @@ const App=()=> {
             <li className="text-[#FAFAFA] font-semibold text-md"></li>
           </ul>
         </div>
-        <div className="flex flex-nowrap mt-4 gap-3 align-center mr-30">
+        <div className="flex flex-nowrap mt-4 gap-3 align-center md:mr-20 lg:mr-30">
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
         </div>
       </div>
-      <p className="text-center text-[#FAFAFA] font-bold text-l pb-5 mt-5 ">All Rights Reserved 2026.</p>
+      <p className="text-center text-[#FAFAFA] font-bold text-l pb-5 mt-5">All Rights Reserved 2026.</p>
     </footer>
     </main>
   )
