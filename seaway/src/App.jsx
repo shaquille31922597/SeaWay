@@ -4,38 +4,38 @@ const App=()=> {
     <nav className="w-screen h-4 lg:h-6 content-center">
       <h1 className="font-bold text-sm text-left ml-2 mt-2">SEAWAY</h1>
     </nav>
-    <header className="flex flex-nowrap gap-5 justify-between mt-20">
-      <div className="ml-10 mt-15">
+    <header className="flex flex-nowrap gap-5 justify-between mx-5 mt-20">
+      <div className="md:ml-5 lg:ml-10 mt-15">
       <h1 className="font-bold sm:text-2xl md:text-5xl lg:text-7xl text-left">SeaWay</h1>
-      <h1 className="font-bold sm:text-2xl md:text-5xl lg:text-7xl text-left">Cargo Shipping Ltd</h1>
+      <h1 className="font-bold sm:text-2xl md:text-5xl lg:text-7xl text-wrap text-left">Cargo Shipping Ltd</h1>
       <p className="font-bold text-sm sm:text-md mt-6 text-left"> Moving Across the World, Trusted by Millions Worldwide.</p>
       <p className="font-bold text-sm sm:text-md mt-2">SeaWay, The Sea is Ours.</p>
       <div className="flex flex-nowrap gap-15 mt-10">
       <button className="bg-blue-600 rounded-3xl text-nowrap font-bold py-1 px-8 text-white">Book now</button>
       <button className="bg-gray-200 rounded-3xl text-nowrap font-bold py-1 px-8">Contact us</button>
       </div>
-      <div className="flex flex-nowrap mt-30 align-center gap-3">
+      <div className="flex flex-nowrap md:mt-40 lg:mt-30 align-center gap-3">
         <div className="content-center">
-          <h1 className="font-bold place-self-center text-xl">32</h1>
+          <h1 className="font-bold place-self-center text-2xl">32</h1>
           <p className="font-bold text-nowrap place-self-content text-md">Cargos Shipped</p>
         </div>
         <div>
-          <h1 className="font-bold place-self-center text-xl">5m+</h1>
+          <h1 className="font-bold place-self-center text-2xl">5m+</h1>
           <p className="font-bold text-nowrap place-self-center text-md">Trusted Clients</p>
         </div>
         <div clasName="">
-          <h1 className="font-bold place-self-center text-xl">1889</h1>
+          <h1 className="font-bold place-self-center text-2xl">1889</h1>
           <p className="text-nowrap font-bold place-self-center text-md">Year founded</p>
         </div>
         <div>
-          <h1 className="font-bold place-self-center text-xl">600m+</h1>
+          <h1 className="font-bold place-self-center text-2xl">600m+</h1>
           <p className="font-bold text-nowrap place-self-center text-md">Cargo Shipped</p>
         </div>
       </div>
       </div>
-      <div className="mr-5">
-        <div className="bg-gray-300 rounded-4xl md:w-80 lg:w-100 md:h-13 md:max-h-140  mr-20"></div>
-        <div className="bg-gray-400 -translate-y-100 translate-x-80 rounded-3xl md:w-30 lg:w-40 md:h-15 lg:h-20"></div>
+      <div className="md:mr-20 lg:mr-30">
+        <div className="bg-gray-300 rounded-4xl md:w-90 lg:w-100  md:h-140"></div>
+        <div className="bg-gray-400 md:-translate-y-90 lg:-translate-y-100 md:translate-x-70 lg:translate-x-80 rounded-3xl md:w-35 lg:w-40 md:h-20 lg:h-20"></div>
       </div>
     </header>
       <section className="bg-[#FAFAFA]">
