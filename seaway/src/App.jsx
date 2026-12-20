@@ -6,8 +6,8 @@ const App=()=> {
     </nav>
     <header className="flex flex-nowrap gap-5 justify-between mx-5 mt-20">
       <div className="md:ml-5 lg:ml-10 mt-15">
-      <h1 className="font-bold sm:text-2xl md:text-5xl lg:text-7xl text-left">SeaWay</h1>
-      <h1 className="font-bold sm:text-2xl md:text-5xl lg:text-7xl text-wrap text-left">Cargo Shipping Ltd</h1>
+      <h1 className="font-bold sm:text-2xl md:text-6xl lg:text-7xl text-left">SeaWay</h1>
+      <h1 className="font-bold sm:text-2xl md:text-6xl lg:text-7xl text-wrap text-left">Cargo Shipping Ltd</h1>
       <p className="font-bold text-sm sm:text-md mt-6 text-left"> Moving Across the World, Trusted by Millions Worldwide.</p>
       <p className="font-bold text-sm sm:text-md mt-2">SeaWay, The Sea is Ours.</p>
       <div className="flex flex-nowrap gap-15 mt-10">
@@ -34,21 +34,21 @@ const App=()=> {
       </div>
       </div>
       <div className="md:mr-20 lg:mr-30">
-        <div className="bg-gray-300 rounded-4xl md:w-90 lg:w-100  md:h-140"></div>
+        <div className="bg-gray-300 rounded-4xl md:w-90 lg:w-100 md:h-140"></div>
         <div className="bg-gray-400 md:-translate-y-90 lg:-translate-y-100 md:translate-x-70 lg:translate-x-80 rounded-3xl md:w-35 lg:w-40 md:h-20 lg:h-20"></div>
       </div>
     </header>
       <section className="bg-[#FAFAFA]">
-        <h1 className="text-5xl font-bold text-center mt-25">SeaWay</h1>
+        <h1 className="md:text-4xl lg:text-5xl font-bold text-center mt-25">SeaWay</h1>
         <p className="text-center font-bold text-lg mt-2">The Sea is Ours.</p>
-        <p className="text-justify font-bold text-md mx-70 mt-5 mb-5">Seaway Cargo Shipping Ltd was founded 
+        <p className="md:text-center lg:text-justify font-bold text-md md:mx-30 lg:mx-70 mt-5 mb-5">Seaway Cargo Shipping Ltd was founded 
           and established in the year 1889, moving entrusted goods from continents to continents. Seaway has been here,
           holding memories and good sayings from our trusted clients. From handling full container storage, 
           to delivering oversized machineries, SeaWay offers amazing services to their trusted clients and their new clients,
           our services includes:</p>
       </section>
       <section className="bg-[#FAFAFA]">
-        <div className="flex flex-wrap gap-1 mb-40 mx-20 justify-center">
+        <div className="flex flex-wrap gap-1 md:mb-20 lg:mb-40 md:mx-0 lg:mx-20 justify-center">
           <div className="">
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
             <div className="font-bold place-self-center text-md">Shipping Internationally</div>
@@ -80,19 +80,18 @@ const App=()=> {
         </div>
       </section>
       <section>
-        <h1 className="text-5xl font-bold text-center mt-15">Why Choose SeaWay</h1>
-        <p className="text-justify font-bold text-md mx-70 mt-5">We own the Sea. You name it, we move it, We are SeaWay,
+        <h1 className="md:text-4xl lg:text-5xl font-bold text-center md:mt-10 lg:mt-15">Why Choose SeaWay</h1>
+        <p className="text-justify font-bold mb-5 text-md md:mx-30 lg:mx-70 mt-5">We own the Sea. You name it, we move it, We are SeaWay,
           We put our customer's trust ahead, giving our customers reassured reliability and smooth delivery. We are trusted
-          by 5m+ customers worldwide, delivering and standing out for customers.</p>
-          <p className="font-bold text-md text-center mb-9">You Can Become One Two</p>
+          by 5m+ customers worldwide, delivering and standing out for customers. You Can Become One Two</p>
         <div className="flex flex-nowrap justify-center mb-30 gap-5">
-          <button className="bg-blue-600 text-white font-bold text-md rounded-3xl py-1 px-4">Become a Customer</button>
-          <a href="" className="py-1 px-10 font-bold text-md rounded-3xl bg-[#E5E5E5]">Call us</a>
+          <button className="bg-blue-600 text-white text-center font-bold md:text-sm lg:text-md rounded-3xl py-1 px-4">Become a Customer</button>
+          <a href="" className="py-1 px-10 font-bold text-center md:text-sm lg:text-md rounded-3xl bg-[#E5E5E5]">Call us</a>
         </div>
       </section>
       <section>
-        <h1 className="text-5xl font-bold text-center mt-15">We Are SeaWay,</h1>
-        <p className="text-5xl font-bold text-center mb-15">You Name It, We Move It.</p>
+        <h1 className="md:text-4xl lg:text-5xl font-bold text-center md:mt-5 lg:mt-15">We Are SeaWay,</h1>
+        <p className="md:text-4xl lg:text-5xl font-bold text-center mb-15">You Name It, We Move It.</p>
       </section>
     <footer className="bg-black">
       <h3 className="font-bold text-lg text-[#FAFAFA] ml-5 pt-4 text-left">SeaWay</h3>
