@@ -1,31 +1,31 @@
 const App=()=> {
   return (
     <main className="bg-[#FAFAFA] w-screen h-screen">
-    <nav className="w-screen h-4 lg:h-6 content-center">
-      <h1 className="font-bold md:text-lg lg:text-sm text-left md:ml-4 lg:ml-2 mt-2">SEAWAY</h1>
+    <nav className="w-screen h-2 md:h-4 lg:h-6 content-center">
+      <h1 className="font-bold sm:text-sm md:text-lg lg:text-sm text-left sm:ml-2 md:ml-4 lg:ml-2 mt-2">SEAWAY</h1>
     </nav>
-    <header className="flex flex-nowrap gap-5 justify-between mx-5 mt-20">
-      <div className="md:ml-5 lg:ml-10 mt-15">
-      <h1 className="font-bold sm:text-2xl md:text-6xl lg:text-7xl text-left">SeaWay</h1>
-      <h1 className="font-bold sm:text-2xl md:text-6xl lg:text-7xl text-wrap text-left">Cargo Shipping Ltd</h1>
-      <p className="font-bold text-sm sm:text-md mt-6 text-left"> Moving Across the World, Trusted by Millions Worldwide.</p>
+    <header className="flex flex-nowrap gap-5 justify-between mx-1 lg:mx-5 mt-20">
+      <div className="sm:ml-2 md:ml-5 lg:ml-2 mt-15">
+      <h1 className="font-bold sm:text-5xl md:text-6xl lg:text-7xl text-left">SeaWay</h1>
+      <h1 className="font-bold sm:text-5xl md:text-6xl lg:text-7xl text-wrap text-left">Cargo Shipping Ltd</h1>
+      <p className="font-bold text-sm sm:text-md mt-6 text-wrap md:text-nowrap text-left"> Moving Across the World, Trusted by Millions Worldwide.</p>
       <p className="font-bold text-sm sm:text-md mt-2">SeaWay, The Sea is Ours.</p>
-      <div className="flex flex-nowrap gap-15 mt-10">
-      <button className="bg-blue-600 rounded-3xl text-nowrap md:text-sm lg:text-md font-bold py-1 px-8 text-white">Book now</button>
-      <button className="bg-gray-200 rounded-3xl text-nowrap md:text-sm lg:text-md font-bold py-1 px-8">Contact us</button>
+      <div className="flex flex-nowrap sm:gap-5 md:gap-7 lg:gap-15 sm:mt-15 md:mt-10">
+      <button className="bg-blue-600 rounded-3xl text-nowrap sm:text-sm lg:text-md font-bold py-1 px-8 text-white">Book now</button>
+      <button className="bg-gray-200 rounded-3xl text-nowrap sm:text-sm lg:text-md font-bold py-1 px-8">Contact us</button>
       </div>
-      <div className="flex flex-nowrap md:mt-30 lg:mt-25 align-center gap-3">
+      <div className="flex flex-nowrap sm:mt-25 md:mt-30 lg:mt-25 align-center gap-2">
         <div className="content-center">
-          <h1 className="font-bold place-self-center text-2xl">32</h1>
-          <p className="font-bold text-nowrap place-self-content text-md">Cargos Shipped</p>
+          <h1 className="font-bold place-self-center sm:text-xl md:text-2xl">1892</h1>
+          <p className="font-bold text-nowrap place-self-content sm:text-xl md:text-md">Year Founded</p>
         </div>
         <div>
           <h1 className="font-bold place-self-center text-2xl">5m+</h1>
           <p className="font-bold text-nowrap place-self-center text-md">Trusted Clients</p>
         </div>
         <div clasName="">
-          <h1 className="font-bold place-self-center text-2xl">1889</h1>
-          <p className="text-nowrap font-bold place-self-center text-md">Year founded</p>
+          <h1 className="font-bold place-self-center text-2xl">73</h1>
+          <p className="text-nowrap font-bold place-self-center text-md">Cargo Ships</p>
         </div>
         <div>
           <h1 className="font-bold place-self-center text-2xl">600m+</h1>
@@ -48,7 +48,7 @@ const App=()=> {
           our services includes:</p>
       </section>
       <section className="bg-[#FAFAFA]">
-        <div className="flex flex-wrap gap-1 md:mb-20 lg:mb-40 md:mx-5 justify-center">
+        <div className="flex flex-wrap gap-1 md:mb-20 lg:mb-40 md:mx-2 lg:mx-5 justify-center">
           <div className="">
             <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
             <div className="font-bold place-self-center md:text-sm lg:text-md">Shipping Internationally</div>
