@@ -4,11 +4,11 @@ const App=()=> {
     <nav className="w-screen h-2 md:h-4 lg:h-6 content-center">
       <h1 className="font-bold sm:text-sm md:text-lg lg:text-sm text-left sm:ml-2 md:ml-4 lg:ml-2 mt-2">SEAWAY</h1>
     </nav>
-    <header className="flex flex-nowrap sm:gap-2 md:gap-5 justify-between mx-1 sm:mr-2 lg:mr-0 lg:mx-5 sm:mt-15 md:mt-20">
+    <header className="flex flex-nowrap sm:gap-2 md:gap-5 justify-between mx-1 lg:mx-5 sm:mt-15 md:mt-20">
       <div className="sm:ml-2 md:ml-5 lg:ml-2 mt-15">
-      <h1 className="font-bold sm:text-5xl md:text-6xl lg:text-7xl text-left">SeaWay</h1>
-      <h1 className="font-bold sm:text-5xl md:text-6xl lg:text-7xl text-wrap text-left">Cargo Shipping Ltd</h1>
-      <p className="font-bold text-sm sm:text-md mt-6 text-wrap md:text-nowrap text-left"> Moving Across the World, Trusted by Millions Worldwide.</p>
+      <h1 className="font-bold sm:text-4xl md:text-6xl lg:text-7xl text-left">SeaWay</h1>
+      <h1 className="font-bold sm:text-4xl md:text-6xl lg:text-7xl text-wrap text-left">Cargo Shipping Ltd</h1>
+      <p className="font-bold sm:text-sm md:text-md mt-6 text-wrap md:text-nowrap text-left"> Moving Across the World, Trusted by Millions Worldwide.</p>
       <p className="font-bold text-sm sm:text-md mt-2">SeaWay, The Sea is Ours.</p>
       <div className="flex flex-nowrap sm:gap-5 md:gap-7 lg:gap-15 sm:mt-15 md:mt-10">
       <button className="bg-blue-600 rounded-3xl text-nowrap sm:text-sm lg:text-md font-bold py-1 px-8 text-white">Book now</button>
@@ -33,13 +33,13 @@ const App=()=> {
         </div>
       </div>
       </div>
-      <div className="sm:mr-5 md:mr-20 lg:mr-30">
+      <div className="sm:mr-14 md:mr-20 lg:mr-30">
         <div className="bg-gray-300 rounded-4xl sm:w-70 sm:h-120 md:w-90 lg:w-100 md:h-140"></div>
-        <div className="bg-gray-400 md:-translate-y-90 lg:-translate-y-100 md:translate-x-70 lg:translate-x-80 rounded-3xl md:w-35 lg:w-40 md:h-20 lg:h-20"></div>
+        <div className="bg-gray-400 sm:-translate-y-80 md:-translate-y-90 lg:-translate-y-100 sm:translate-x-50 md:translate-x-70 lg:translate-x-80 rounded-3xl sm:w-30 md:w-35 lg:w-40 sm:h-20 md:h-20 lg:h-20"></div>
       </div>
     </header>
       <section className="bg-[#FAFAFA]">
-        <h1 className="sm:text-2xl md:text-4xl lg:text-5xl font-bold text-center mt-15">SeaWay</h1>
+        <h1 className="sm:text-2xl md:text-4xl lg:text-5xl font-bold text-center sm:mt-6 md:mt-15">SeaWay</h1>
         <p className="text-center sm:text-sm md:text-md font-bold text-lg sm:mt-1 md:mt-2">The Sea is Ours.</p>
         <p className="text-center font-bold sm:text-sm md:text-md sm:mx-15 md:mx-30 lg:mx-40 mt-5 mb-5">Seaway Cargo Shipping Ltd was founded 
           and established in the year 1889, moving entrusted goods from continents to continents. Seaway has been here,
@@ -100,22 +100,22 @@ const App=()=> {
         <div className="ml-5">
           <h1 className="text-[#FAFAFA] font-bold sm:text-md lg:text-lg">Our Services</h1>
           <ul>
-            <li className="text-[#FAFAFA] font-semibold text-md">Shipping FCL</li> 
-            <li className="text-[#FAFAFA] font-semibold text-md">Shipping LCL</li>
-            <li className="text-[#FAFAFA] font-semibold text-md">Warehousing</li>
-            <li className="text-[#FAFAFA] font-semibold text-md"></li>
+            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md">Shipping FCL</li> 
+            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md">Shipping LCL</li>
+            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md">Warehousing</li>
+            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md"></li>
           </ul>
         </div>]
         <div>
-          <h1 className="text-[#FAFAFA] font-bold text-lg">Address:</h1>
+          <h1 className="text-[#FAFAFA] font-bold sm:text-md md:text-lg">Address:</h1>
           <ul>
-            <li className="text-[#FAFAFA] font-semibold text-md"></li>
-            <li className="text-[#FAFAFA] font-semibold text-md"></li>
-            <li className="text-[#FAFAFA] font-semibold text-md"></li>
-            <li className="text-[#FAFAFA] font-semibold text-md"></li>
+            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md"></li>
+            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md"></li>
+            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md"></li>
+            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md"></li>
           </ul>
         </div>
-        <div className="flex flex-nowrap mt-4 gap-3 align-center md:mr-20 lg:mr-30">
+        <div className="flex flex-nowrap mt-4 gap-3 align-center sm:mr-7 md:mr-20 lg:mr-30">
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
