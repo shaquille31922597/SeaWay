@@ -1,21 +1,23 @@
 const App=()=> {
   return (
-    <main className="bg-[#FAFAFA] overscroll-y-auto w-screen h-screen">
+    <main className="bg-[#FAFAFA] overscroll-y-auto">
     <nav className="w-screen h-2 md:h-4 lg:h-6 content-center">
       <h1 className="font-bold text-sm md:text-lg lg:text-sm text-left ml-2 md:ml-4 lg:ml-2 mt-2">SEAWAY</h1>
     </nav>
-    <header className="flex flex-nowrap sm:gap-2 md:gap-5 justify-between mx-1 lg:mx-5 sm:mt-15 md:mt-20">
-      <div className="ml-2 md:ml-5 lg:ml-2 mt-30 sm:mt-15">
-      <h1 className="font-bold text-3xl sm:text-4xl md:text-6xl lg:text-7xl text-left">SeaWay</h1>
-      <h1 className="font-bold text-3xl mr-60 sm:mr-0 sm:text-4xl md:text-6xl lg:text-7xl text-wrap text-left">Cargo Shipping Ltd</h1>
-      <p className="font-bold bg-gray-300 sm:ml-0 md:ml-2 mr-60 sm:mr-0 text-xs sm:text-sm md:text-md mt-2 sm:mt-6 text-wrap md:text-nowrap text-left">
+    <header className="flex flex-nowrap gap-2 md:gap-5 justify-between mx-auto sm:mr-0 lg:mx-5 mt-5 sm:mt-15 md:mt-20">
+      <div className=" w-60 sm:w-90 md:w-120 lg:w-150 ml-2 md:ml-5 lg:ml-2 mt-10 sm:mt-15">
+      <h1 className="font-bold text-4xl md:text-6xl lg:text-7xl text-left">SeaWay</h1>
+      <h1 className="font-bold text-4xl mr-50 sm:mr-0 md:text-6xl lg:text-7xl sm:text-wrap text-left">Cargo Shipping Ltd</h1>
+      <span className="flex flex-wrap">
+      <p className="font-bold ml-0 mr-50 sm:mr-0 text-xs sm:text-sm md:text-md mt-2 sm:mt-6 text-wrap md:text-nowrap text-left">
         Moving Across the World, Trusted by Millions Worldwide.</p>
-      <p className="font-bold text-xs sm:text-sm md:text-md mt-2">SeaWay, The Sea is Ours.</p>
-      <div className="flex flex-nowrap sm:gap-5 md:gap-7 lg:gap-15 sm:mt-15 md:mt-10">
-      <button className="bg-blue-600 rounded-3xl text-nowrap text-xs sm:text-sm lg:text-md font-bold py-1 px-6 sm:px-8 text-white">Book now</button>
-      <button className="bg-gray-200 rounded-3xl text-nowrap text-xs sm:text-sm lg:text-md font-bold py-1 px-8">Contact us</button>
-      </div>
-      <div className="flex flex-nowrap sm:mt-13 md:mt-30 lg:mt-25 align-center gap-1 sm:gap-2">
+        </span>
+      <p className="font-bold text-xs sm:text-sm md:text-md mt-2 sm:mt-2">SeaWay, The Sea is Ours.</p>
+      <span className="w-30 mt-15 sm:mt-15 md:mt-10">
+      <button className="bg-blue-600 mt-8 sm:mt-15 md:mt-10 mr-3 rounded-3xl text-nowrap text-xs sm:text-sm lg:text-md font-bold py-1 px-6 sm:px-8 text-white">Book now</button>
+      <button className="bg-gray-200 rounded-3xl text-nowrap text-xs sm:text-sm lg:text-md font-bold py-1 px-6 sm:px-8">Contact us</button>
+      </span>
+      <div className="flex flex-wrap mr-10 sm:mr-10 sm:mx-0 mt-5 sm:mt-13 md:mt-15 lg:mt-25 align-start sm:align-center gap-3 sm:gap-2">
         <div className="content-center">
           <h1 className="font-bold place-self-center text-sm sm:text-lg md:text-2xl">1892</h1>
           <p className="font-bold text-nowrap place-self-content text-xs sm:text-sm md:text-md">Year Founded</p>
@@ -34,10 +36,10 @@ const App=()=> {
         </div>
       </div>
       </div>
-      <div className="mr-9 sm:mr-14 md:mr-20 lg:mr-30">
-        <div className="bg-gray-300 rounded-4xl w-60 sm:w-70 h-100 sm:h-120 md:w-90 lg:w-100 md:h-140"></div>
-        <div className="bg-gray-400 -translate-y- sm:-translate-y-80 md:-translate-y-90 lg:-translate-y-100 sm:translate-x-50 
-        md:translate-x-70 lg:translate-x-80 rounded-3xl sm:w-30 md:w-35 lg:w-40 sm:h-20 md:h-20 lg:h-20"></div>
+      <div className="w-auto  mr-5 sm:mr-10 md:mr-10 lg:mr-10">
+        <div className="bg-gray-300 place-self-center mt-6 sm:mt-0 rounded-4xl w-60 h-100 sm:w-70 h-100 sm:h-120 md:w-90 lg:w-100 md:h-140"></div>
+        <div className="bg-gray-400 -translate-y-60 sm:-translate-y-80 md:-translate-y-90 lg:-translate-y-100 translate-x-35 sm:translate-x-48 
+        md:translate-x-65 lg:translate-x-70 rounded-3xl w-30 md:w-35 lg:w-40 h-20 sm:h-20 md:h-20 lg:h-20"></div>
       </div>
     </header>
       <section className="bg-[#FAFAFA]">
