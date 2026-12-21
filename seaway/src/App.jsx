@@ -1,6 +1,6 @@
 const App=()=> {
   return (
-    <main className="bg-[#FAFAFA] w-screen h-screen">
+    <main className="bg-[#FAFAFA] overscroll-y-auto w-screen h-screen">
     <nav className="w-screen h-2 md:h-4 lg:h-6 content-center">
       <h1 className="font-bold sm:text-sm md:text-lg lg:text-sm text-left sm:ml-2 md:ml-4 lg:ml-2 mt-2">SEAWAY</h1>
     </nav>
@@ -49,32 +49,32 @@ const App=()=> {
       </section>
       <section className="bg-[#FAFAFA]">
         <div className="flex flex-wrap gap-1 md:mb-20 lg:mb-40 md:mx-2 lg:mx-5 justify-center">
-          <div className="">
-            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+          <div>
+            <div className="bg-gray-400 sm:w-75 md:w-80 sm:h-55 md:h-60 rounded-4xl"></div>
             <div className="font-bold place-self-center sm:text-sm lg:text-md">Shipping Internationally</div>
           </div>
           <div>
-            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="bg-gray-400 sm:w-75 md:w-80 sm:h-55 md:h-60 rounded-4xl"></div>
             <div className="font-bold place-self-center sm:text-sm lg:text-md">Shared or Full Containers</div>
           </div>
           <div>
-            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="bg-gray-400 sm:w-75 md:w-80 sm:h-55 md:h-60 rounded-4xl"></div>
             <div className="font-bold place-self-center sm:text-sm lg:text-md">High Maintainence of Goods</div>
           </div>
           <div>
-            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="bg-gray-400 sm:w-75 md:w-80 sm:h-55 md:h-60 rounded-4xl"></div>
             <div className="font-bold place-self-center sm:text-sm lg:text-md">Warehousing</div>
           </div>
           <div>
-            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="bg-gray-400 sm:w-75 md:w-80 sm:h-55 md:h-60 rounded-4xl"></div>
             <div className="font-bold place-self-center sm:text-sm lg:text-md">Accountability</div>
           </div>
           <div>
-            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="bg-gray-400 sm:w-75 md:w-80 sm:h-55 md:h-60 rounded-4xl"></div>
             <div className="font-bold place-self-center sm:text-sm lg:text-md">Availability</div>
           </div>
           <div>
-            <div className="bg-gray-400 w-80 h-60 rounded-4xl"></div>
+            <div className="bg-gray-400 sm:w-75 md:w-80 sm:h-55 md:h-60 rounded-4xl"></div>
             <div className="font-bold place-self-center sm:text-sm lg:text-md">Trust and Safe Delivery</div>
           </div>
         </div>
@@ -93,7 +93,7 @@ const App=()=> {
         <h1 className="sm:text-2xl md:text-4xl lg:text-5xl font-bold text-center sm:mt-10 lg:mt-15">We Are SeaWay,</h1>
         <p className="sm:text-2xl md:text-4xl lg:text-5xl font-bold text-center mb-10">You Name It, We Move It.</p>
       </section>
-    <footer className="bg-black">
+    <footer className="bg-black overscroll-y-auto">
       <h3 className="font-bold text-lg text-[#FAFAFA] ml-5 pt-4 text-left">SeaWay</h3>
       <p className="font-bold sm:text-sm md:text-md text-[#FAFAFA] ml-5 text-left">The Sea is Ours.</p>
       <div className="flex flex-nowrap h-auto w-srceen mt-5 mb-10 justify-between gap-20">
@@ -102,10 +102,10 @@ const App=()=> {
           <ul>
             <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md">Shipping FCL</li> 
             <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md">Shipping LCL</li>
+            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md">High Maintainance of goods</li>
             <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md">Warehousing</li>
-            <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md"></li>
           </ul>
-        </div>]
+        </div>
         <div>
           <h1 className="text-[#FAFAFA] font-bold sm:text-md md:text-lg">Address:</h1>
           <ul>
@@ -115,14 +115,14 @@ const App=()=> {
             <li className="text-[#FAFAFA] font-semibold sm:text-sm md:text-md"></li>
           </ul>
         </div>
-        <div className="flex flex-nowrap mt-4 gap-3 align-center sm:mr-7 md:mr-20 lg:mr-30">
+        <div className="flex flex-nowrap mt-4 sm:gap-2 md:gap-3 align-center sm:mr-7 md:mr-20 lg:mr-30">
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
           <div className="bg-gray-200 w-15 h-15 rounded-4xl"></div>
         </div>
       </div>
-      <p className="text-center text-[#FAFAFA] font-bold text-l pb-5 mt-5">All Rights Reserved 2026.</p>
+      <p className="text-center text-[#FAFAFA] font-bold sm:text-md lg:text-lg pb-5 mt-5">All Rights Reserved 2026.</p>
     </footer>
     </main>
   )
